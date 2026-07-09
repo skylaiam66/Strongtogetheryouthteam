@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:40px; }
+        input, textarea { 
+            width:100%; 
+            padding:12px; 
+            margin-bottom:15px; 
+            border-radius:8px; 
+            border:2px solid #22c55e; 
+            background:#1a3a1f; 
+            color:#fff; 
+            font-size:1rem;
+        }
+        input::placeholder, textarea::placeholder { color:#aaa; }
+    </style>
+    <script>
+    function contactWhatsApp() {
+      let name = document.getElementById('cname').value;
+      let phone = document.getElementById('cphone').value;
+      let email = document.getElementById('cemail').value;
+      let msg = document.getElementById('cmsg').value;
+      if(name=="" || msg==""){ alert("Please fill Name and Message"); return false; }
+      let message = `Hello Strong Together Youth Team%0A%0ANEW MESSAGE%0A---------------------------------%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email}%0AMessage: ${msg}`;
+      let url = `https://wa.me/256748093458?text=${message}`;
+      window.open(url, '_blank');
+    }
+    </script>
+</head>
+<body>
+<header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+    <h1>CONTACT US</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="chapters.html">Chapters</a>
+    <a href="services.html">Services</a>
+    <a href="membership.html">Membership</a>
+    <a href="donate.html">Donate</a>
+    <a href="booking.html">Book</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section style="max-width:1100px; margin:auto; padding:60px 20px;">
+    <h2 style="text-align:center;">GET IN TOUCH</h2>
+    <div class="green-line"></div>
+    <p style="text-align:center; margin-bottom:40px;">We’d love to hear from you. Reach us via WhatsApp, Email or visit us.</p>
+
+    <div class="contact-grid">
+        <!-- LEFT: CONTACT INFO -->
+        <div>
+            <h3 style="color:#22c55e; margin-bottom:20px;">Our Details</h3>
+            <p><b>📍 Address:</b><br>Kambuga Town Council, Uganda<br>P.O BOX 3000</p>
+            <p style="margin-top:15px;"><b>📱 WhatsApp / Phone:</b><br><a href="https://wa.me/256748093458" target="_blank" style="color:#22c55e;">+256 748 093 458</a></p>
+            <p style="margin-top:15px;"><b>📧 Email:</b><br><a href="mailto:strongtogetheryouthteam@gmail.com" style="color:#22c55e;">strongtogetheryouthteam@gmail.com</a></p>
+            <p style="margin-top:15px;"><b>⏰ Working Hours:</b><br>Mon - Fri: 08:00 - 19:00</p>
+            
+            <a href="mailto:strongtogetheryouthteam@gmail.com" 
+               class="btn" 
+               style="background:#22c55e; color:#000; margin-top:20px; display:inline-block;">
+                Email Us Directly
+            </a>
+        </div>
+
+        <!-- RIGHT: CONTACT FORM VIA WHATSAPP -->
+        <div>
+            <h3 style="color:#22c55e; margin-bottom:20px;">Send Us a Message</h3>
+            <p style="margin-bottom:15px;">Fill the form and it will open WhatsApp with your message</p>
+            <input type="text" id="cname" placeholder="Full Name *">
+            <input type="text" id="cphone" placeholder="Phone Number">
+            <input type="email" id="cemail" placeholder="Email Address">
+            <textarea id="cmsg" placeholder="Your Message *" rows="4"></textarea>
+            <button onclick="contactWhatsApp()" class="btn" style="background:#25D366; width:100%;">
+                Send via WhatsApp
+            </button>
+        </div>
+    </div>
+</section>
+
+<footer style="background:#0d2e13; text-align:center; padding:30px 20px; margin-top:50px;">
+    <p>© 2026 Strong Together Youth Team Club | Kambuga Town Council</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kigezi Chapter - Strong Together Youth Team</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* PAGE SPECIFIC - District tags, event cards, gallery */
+    .district-tags { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .tag { background:#1a3a1f; border:1px solid #ff9a03; padding:8px 15px; border-radius:20px; font-size:0.9rem; }
+    
+    .event-card { background:#1a3a1f; border-radius:10px; border-left:4px solid #ff9a03; overflow:hidden; text-align:left; transition:0.3s; }
+    .event-card:hover { transform:translateY(-5px); background:#2d4a30; }
+    .event-card img { width:100%; height:200px; object-fit:cover; }
+    .event-card-content { padding:20px; }
+    .event-card h3 { color:#ff9a03; margin-bottom:10px; }
+    
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:15px; margin-top:30px; }
+    .gallery img { width:100%; height:200px; object-fit:cover; border-radius:10px; border:2px solid #ff9a03; transition:0.3s; }
+    .gallery img:hover { transform:scale(1.05); }
+    
+    .testimonial-card { background:#1a3a1f; padding:25px; border-radius:10px; border-left:4px solid #ff9a03; text-align:center; }
+    .testimonial-img { width:80px; height:80px; border-radius:50%; object-fit:cover; border:3px solid #ff9a03; margin-bottom:15px; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+    <h1 style="color:#ff9a03; font-size:2.5rem;">KIGEZI CHAPTER</h1>
+  </header>
+
+  <!-- NAV - WITH CHAPTERS ACTIVE -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="chapters.html" class="active">Chapters</a> <!-- ACTIVE -->
+    <a href="services.html">Services</a>
+    <a href="membership.html">Membership</a>
+    <a href="donate.html">Donate</a>
+    <a href="booking.html">Book</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section style="background: linear-gradient(rgba(13,46,19,0.85), rgba(13,46,19,0.85)), url('images/slide7.jpg'); background-size: cover; background-position: center; color: white; text-align: center; padding: 100px 20px;">
+    <h2 style="font-size: 2.8rem; margin-bottom: 15px; color:#fff;">Strong Together Youth Team</h2>
+    <h3 style="color:#ff9a03; font-size:1.5rem; margin-bottom:15px;">Kigezi Chapter</h3>
+    <p style="font-size: 1.2rem; max-width:800px; margin:auto;">Empowering Youth in the Highlands of Western Uganda</p>
+    <a href="#join" class="btn" style="margin-top:25px; padding:15px 40px;">Join Kigezi Chapter</a>
+    <br><br>
+    <a href="chapters.html" style="color:#ff9a03; text-decoration:underline;">← Back to All Chapters</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section style="text-align:center;">
+    <h2>ABOUT KIGEZI CHAPTER</h2>
+    <div class="green-line"></div>
+    <p style="font-size: 1.1rem; line-height: 1.8;">
+      Serving youth across the <b>Kigezi Sub-region</b>. We focus on tourism, education, health, climate action and leadership development in the hills of Kigezi.
+    </p>
+    <div class="district-tags">
+      <span class="tag">Kabale</span><span class="tag">Kisoro</span><span class="tag">Rukungiri</span>
+      <span class="tag">Kanungu</span><span class="tag">Rubanda</span><span class="tag">Rukiga</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section style="background: #0d2e13;">
+    <h2>WHAT WE DO</h2>
+    <div class="green-line"></div>
+    <div class="grid">
+      <div class="card">
+        <h3>Tourism Adventures</h3>
+        <p>Exploring Kigezi beauty: Lake Bunyonyi, Mgahinga, Bwindi. Team bonding and eco-tourism projects.</p>
+      </div>
+      <div class="card">
+        <h3>Education Support</h3>
+        <p>School mentorship, career guidance, scholarships and study materials for secondary students.</p>
+      </div>
+      <div class="card">
+        <h3>Health & Climate</h3>
+        <p>Health camps, tree planting, water conservation and climate awareness in highland communities.</p>
+      </div>
+      <div class="card">
+        <h3>Skills & Leadership</h3>
+        <p>Vocational training, youth entrepreneurship and leadership camps for Kigezi youth.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS WITH IMAGES -->
+  <section>
+    <h2>UPCOMING EVENTS</h2>
+    <div class="green-line"></div>
+    
+    <div class="grid">
+      <!-- EVENT 1: CAREER WORKSHOP -->
+      <div class="event-card">
+          <img src="images/slide5.jpg" alt="Career Guidance Workshop">
+          <div class="event-card-content">
+              <h3>Career Guidance Workshop</h3>
+              <p><b>📅 Date:</b> 20th May 2026</p>
+              <p><b>📍 Venue:</b> Kabale Youth Center</p>
+              <p><b>💰 Fee:</b> Free for Members</p>
+              <p style="font-size:0.9rem; color:#ccc;">CV Writing, Interview Skills, Career Paths for S4/S6 Leavers</p>
+              <a href="contact.html" class="btn" style="width:100%;">Register</a>
+          </div>
+      </div>
+
+      <!-- EVENT 2: MOUNTAIN HIKE -->
+      <div class="event-card">
+          <img src="images/slide4.jpg" alt="Mountain Hike">
+          <div class="event-card-content">
+              <h3>Mountain Hike & Clean-up</h3>
+              <p><b>📅 Date:</b> July 2026</p>
+              <p><b>📍 Venue:</b> Mgahinga National Park</p>
+              <p><b>💰 Fee:</b> UGX 40,000/=</p>
+              <p style="font-size:0.9rem; color:#ccc;">Hiking, Team Bonding + Community Clean-up Exercise</p>
+              <a href="https://wa.me/256748093458?text=Hello%20Kigezi%20Chapter%2C%20I%20want%20to%20join%20Mgahinga%20Hike%20July%202026" 
+                 class="btn" style="background:#25D366; width:100%;">Book Now</a>
+          </div>
+      </div>
+
+      <!-- EVENT 3: YOUTH SUMMIT -->
+      <div class="event-card">
+          <img src="images/slide10.jpg" alt="Kigezi Youth Summit">
+          <div class="event-card-content">
+              <h3>Kigezi Youth Summit</h3>
+              <p><b>📅 Date:</b> September 2026</p>
+              <p><b>📍 Venue:</b> Rukungiri District</p>
+              <p><b>💰 Fee:</b> UGX 25,000/=</p>
+              <p style="font-size:0.9rem; color:#ccc;">Leadership, Climate Action & Entrepreneurship Discussions</p>
+              <a href="contact.html" class="btn" style="width:100%;">Register</a>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section style="background:#0d2e13;">
+      <h2>GALLERY</h2>
+      <div class="green-line"></div>
+      <div class="gallery">
+          <img src="images/slide4.jpg" alt="Mountain Hike">
+          <img src="images/slide5.jpg" alt="Career Workshop">
+          <img src="images/slide10.jpg" alt="Community Work">
+      </div>
+  </section>
+
+  <!-- TESTIMONIALS WITH IMAGES -->
+  <section>
+    <h2>TESTIMONIALS</h2>
+    <div class="green-line"></div>
+    
+    <div class="grid">
+        <!-- TESTIMONIAL 1 -->
+        <div class="testimonial-card">
+            <img src="images/testimonial4.jpg" alt="Grace from Kabale" class="testimonial-img">
+            <p>"This team gave me confidence to lead. Through their mentorship I started my own agri-business."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Grace</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Kabale District</p>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="testimonial-card">
+            <img src="images/testimonial5.jpg" alt="David from Kisoro" class="testimonial-img">
+            <p>"The tourism adventures connected me with youth from all 6 districts. We are one Kigezi."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">David</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Kisoro District</p>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="testimonial-card">
+            <img src="images/testimonial6.jpg" alt="Sarah from Rukungiri" class="testimonial-img">
+            <p>"The climate training helped me start a tree nursery. Now I sell 500 seedlings monthly."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Sarah</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Rukungiri District</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" style="background: #0d2e13; text-align: center; border-top:2px solid #ff9a03;">
+    <h2>READY TO JOIN KIGEZI CHAPTER?</h2>
+    <div class="green-line"></div>
+    <p style="font-size: 1.1rem; margin: 20px 0;">Be part of youth transforming the Kigezi highlands</p>
+    
+    <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%20Kigezi%20Chapter%2C%20I%20want%20to%20join.%0A%0AFull%20Name%3A%20%0ADistrict%3A%20%0APhone%3A%20" 
+    target="_blank" 
+    class="btn" 
+    style="background:#25D366; margin:10px;">
+        Join via WhatsApp
+    </a>
+    <a href="contact.html" class="btn" style="margin:10px;">
+        Contact Chapter Leaders
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Strong Together Youth Team - Kigezi Chapter | Kambuga Town Council</p>
+  </footer>
+
+</body>
+</html>

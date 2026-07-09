@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankole Chapter - Strong Together Youth Team</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* PAGE SPECIFIC - District tags, event cards, gallery */
+    .district-tags { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+    .tag { background:#1a3a1f; border:1px solid #22c55e; padding:8px 15px; border-radius:20px; font-size:0.9rem; }
+    
+    .event-card { background:#1a3a1f; border-radius:10px; border-left:4px solid #22c55e; overflow:hidden; text-align:left; transition:0.3s; }
+    .event-card:hover { transform:translateY(-5px); background:#2d4a30; }
+    .event-card img { width:100%; height:200px; object-fit:cover; }
+    .event-card-content { padding:20px; }
+    .event-card h3 { color:#ff9a03; margin-bottom:10px; }
+    
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:15px; margin-top:30px; }
+    .gallery img { width:100%; height:200px; object-fit:cover; border-radius:10px; border:2px solid #22c55e; transition:0.3s; }
+    .gallery img:hover { transform:scale(1.05); }
+    
+    .testimonial-card { background:#1a3a1f; padding:25px; border-radius:10px; border-left:4px solid #22c55e; text-align:center; }
+    .testimonial-img { width:80px; height:80px; border-radius:50%; object-fit:cover; border:3px solid #ff9a03; margin-bottom:15px; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+    <h1 style="color:#ff9a03; font-size:2.5rem;">ANKOLE CHAPTER</h1>
+  </header>
+
+  <!-- NAV - WITH CHAPTERS ACTIVE -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="chapters.html" class="active">Chapters</a> <!-- ACTIVE -->
+    <a href="services.html">Services</a>
+    <a href="membership.html">Membership</a>
+    <a href="donate.html">Donate</a>
+    <a href="booking.html">Book</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section style="background: linear-gradient(rgba(13,46,19,0.85), rgba(13,46,19,0.85)), url('images/slide6.jpg'); background-size: cover; background-position: center; color: white; text-align: center; padding: 100px 20px;">
+    <h2 style="font-size: 2.8rem; margin-bottom: 15px; color:#fff;">Strong Together Youth Team</h2>
+    <h3 style="color:#ff9a03; font-size:1.5rem; margin-bottom:15px;">Ankole Chapter</h3>
+    <p style="font-size: 1.2rem; max-width:800px; margin:auto;">Empowering Youth Across the Heart of Western Uganda</p>
+    <a href="#join" class="btn" style="margin-top:25px; padding:15px 40px;">Join Ankole Chapter</a>
+    <br><br>
+    <a href="chapters.html" style="color:#ff9a03; text-decoration:underline;">← Back to All Chapters</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section style="text-align:center;">
+    <h2>ABOUT ANKOLE CHAPTER</h2>
+    <div class="green-line"></div>
+    <p style="font-size: 1.1rem; line-height: 1.8;">
+      We serve youth across all <b>13 districts of Ankole Sub-region</b>. Our mission is to build leaders, promote agriculture, entrepreneurship, and community transformation.
+    </p>
+    <div class="district-tags">
+      <span class="tag">Mbarara</span><span class="tag">Bushenyi</span><span class="tag">Isingiro</span>
+      <span class="tag">Kiruhura</span><span class="tag">Ibanda</span><span class="tag">Ntungamo</span>
+      <span class="tag">Sheema</span><span class="tag">Rubirizi</span><span class="tag">Mitooma</span>
+      <span class="tag">Buhweju</span><span class="tag">Kazo</span><span class="tag">Rwampara</span>
+      <span class="tag">Mbarara City</span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section style="background: #0d2e13;">
+    <h2>WHAT WE DO</h2>
+    <div class="green-line"></div>
+    <div class="grid">
+      <div class="card">
+        <h3>Skills Training</h3>
+        <p>Leadership, modern farming, entrepreneurship workshops and mentorship programs for youth.</p>
+      </div>
+      <div class="card">
+        <h3>Community Projects</h3>
+        <p>Clean-ups, tree planting, school support, and community outreach across Ankole districts.</p>
+      </div>
+      <div class="card">
+        <h3>Agriculture & Business</h3>
+        <p>Training in dairy farming, coffee growing, and youth agri-business startups.</p>
+      </div>
+      <div class="card">
+        <h3>Sports & Tours</h3>
+        <p>Inter-district sports competitions, exposure tours and cultural exchange programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENTS WITH IMAGES -->
+  <section>
+    <h2>UPCOMING EVENTS</h2>
+    <div class="green-line"></div>
+    
+    <div class="grid">
+      <!-- EVENT 1: LAKE MBURO -->
+      <div class="event-card">
+          <img src="images/slide8.jpg" alt="slide8">
+          <div class="event-card-content">
+              <h3>Lake Mburo DayCation</h3>
+              <p><b>📅 Date:</b> 2nd October 2026</p>
+              <p><b>📍 Venue:</b> Lake Mburo National Park</p>
+              <p><b>💰 Fee:</b> UGX 50,000/= <span style="color:#aaa;">Book with 25k</span></p>
+              <p style="font-size:0.9rem; color:#ccc;">Transport, Entrance, Lunch, Swimming + Team Building</p>
+              <a href="https://wa.me/256748093458?text=Hello%20Ankole%20Chapter%2C%20I%20want%20to%20book%20Lake%20Mburo%20Trip%2002.OCT.2026" 
+                 class="btn" style="background:#25D366; width:100%;">Book Now</a>
+          </div>
+      </div>
+
+      <!-- EVENT 2: LEADERSHIP CAMP -->
+      <div class="event-card">
+          <img src="images/slide8.jpg" alt="Leadership Camp">
+          <div class="event-card-content">
+              <h3>Leadership Camp</h3>
+              <p><b>📅 Date:</b> 15th May 2026</p>
+              <p><b>📍 Venue:</b> Mbarara Youth Center</p>
+              <p><b>💰 Fee:</b> UGX 30,000/=</p>
+              <p style="font-size:0.9rem; color:#ccc;">3 Days of Leadership, Public Speaking & Career Training</p>
+              <a href="contact.html" class="btn" style="width:100%;">Register</a>
+          </div>
+      </div>
+
+      <!-- EVENT 3: AGRI-BUSINESS TRAINING -->
+      <div class="event-card">
+          <img src="images/slide10.jpg" alt="Agri Business Training">
+          <div class="event-card-content">
+              <h3>Agri-Business Training</h3>
+              <p><b>📅 Date:</b> 28th June 2026</p>
+              <p><b>📍 Venue:</b> Bushenyi District HQ</p>
+              <p><b>💰 Fee:</b> UGX 20,000/=</p>
+              <p style="font-size:0.9rem; color:#ccc;">Dairy, Coffee, Piggery + How to access youth funds</p>
+              <a href="contact.html" class="btn" style="width:100%;">Register</a>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section style="background:#0d2e13;">
+      <h2>GALLERY</h2>
+      <div class="green-line"></div>
+      <div class="gallery">
+          <img src="images/slide6.jpg" alt="Ankole Community Work">
+          <img src="images/slide8.jpg" alt="Leadership Training">
+          <img src="images/slide10.jpg" alt="Sports Event">
+      </div>
+  </section>
+
+  <!-- TESTIMONIALS WITH IMAGES -->
+  <section>
+    <h2>TESTIMONIALS</h2>
+    <div class="green-line"></div>
+    
+    <div class="grid">
+        <!-- TESTIMONIAL 1 -->
+        <div class="testimonial-card">
+            <img src="images/testimonial1.jpg" alt="Joseph from Mbarara" class="testimonial-img">
+            <p>"Through Ankole Chapter I learned dairy farming. Now I support my family and employ 2 people."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Joseph</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Mbarara District</p>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="testimonial-card">
+            <img src="images/testimonial2.jpg" alt="Aisha from Bushenyi" class="testimonial-img">
+            <p>"The leadership camp changed me. I am now mobilizing youth in my sub-county."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Aisha</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Bushenyi District</p>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="testimonial-card">
+            <img src="images/testimonial3.jpg" alt="David from Isingiro" class="testimonial-img">
+            <p>"We started a youth SACCO with training from Strong Together. We now have 30 members."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">David</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Isingiro District</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" style="background: #0d2e13; text-align: center; border-top:2px solid #ff9a03;">
+    <h2>READY TO JOIN ANKOLE CHAPTER?</h2>
+    <div class="green-line"></div>
+    <p style="font-size: 1.1rem; margin: 20px 0;">Be part of the movement transforming Ankole youth</p>
+    
+    <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%20Ankole%20Chapter%2C%20I%20want%20to%20join.%0A%0AFull%20Name%3A%20%0ADistrict%3A%20%0APhone%3A%20" 
+    target="_blank" 
+    class="btn" 
+    style="background:#25D366; margin:10px;">
+        Join via WhatsApp
+    </a>
+    <a href="contact.html" class="btn" style="margin:10px;">
+        Contact Chapter Leaders
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Strong Together Youth Team </p>
+  </footer>
+
+</body>
+</html>

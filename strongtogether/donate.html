@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .donation-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px, 1fr)); gap:15px; margin:20px 0; }
+        .donation-btn { 
+            background:#1a3a1f; 
+            border:2px solid #22c55e; 
+            color:#22c55e; 
+            padding:15px; 
+            border-radius:8px; 
+            text-decoration:none; 
+            font-weight:bold; 
+            transition:0.3s;
+            display:block;
+        }
+        .donation-btn:hover { background:#22c55e; color:#000; }
+    </style>
+</head>
+<body>
+<header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+    <h1>DONATE & SUPPORT US</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="chapters.html">Chapters</a>
+    <a href="services.html">Services</a>
+    <a href="membership.html">Membership</a>
+    <a href="donate.html">Donate</a>
+    <a href="booking.html">Book</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section style="max-width:1000px; margin:auto; padding:60px 20px; text-align:center;">
+    <h2>SUPPORT OUR COMMUNITY WORK</h2>
+    <div class="green-line"></div>
+    <p style="font-size:1.1rem; margin-bottom:30px;">
+        Your donation helps us run community projects, youth empowerment, sports, tours and support programs. <br>
+        Every contribution counts. Thank you for supporting Strong Together Youth Team.
+    </p>
+
+    <div class="grid" style="gap:40px;">
+        <!-- LEFT: IMAGE + MESSAGE -->
+        <div>
+            <img src="images/slide10.jpg" style="width:100%; border-radius:10px; margin-bottom:15px;">
+            <p><b>Community Based Volunteerism</b> <br>
+            Together we can help the community with needs, cleanups, school support, and youth programs.</p>
+        </div>
+
+        <!-- RIGHT: DONATION OPTIONS -->
+        <div>
+            <h3 style="color:#22c55e; margin-bottom:15px;">Quick Donation Amounts - Tap to Donate</h3>
+            
+            <!-- THESE GO DIRECT TO WHATSAPP WITH AMOUNT -->
+            <div class="donation-grid">
+                <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20donate%20UGX%2020%2C000.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ADistrict%3A%20" target="_blank" class="donation-btn">UGX 20,000</a>
+                <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20donate%20UGX%2050%2C000.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ADistrict%3A%20" target="_blank" class="donation-btn">UGX 50,000</a>
+                <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20donate%20UGX%20100%2C000.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ADistrict%3A%20" target="_blank" class="donation-btn">UGX 100,000</a>
+                <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20donate%20UGX%20500%2C000.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ADistrict%3A%20" target="_blank" class="donation-btn">UGX 500,000</a>
+            </div>
+
+            <h3 style="color:#22c55e; margin:30px 0 15px;">Custom Amount</h3>
+            <p style="margin-bottom:20px;">For other amounts, click below and send us your details</p>
+            
+            <!-- MAIN BUTTON FOR CUSTOM -->
+            <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20make%20a%20donation.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ADistrict%3A%20%0ADonation%20Amount%3A%20UGX%20%0APurpose%20of%20Donation%3A%20%28e.g.%20Sports%2C%20Projects%2C%20General%20Support%29%0A%0AThank%20you" 
+            target="_blank" 
+            class="btn" 
+            style="background:#25D366; font-size:1.1rem; padding:15px 40px; width:100%;">
+                Submit via WhatsApp
+            </a>
+            <p style="font-size:0.9rem; margin-top:15px;">* Mobile Money payment details will be sent to you after submitting.</p>
+        </div>
+    </div>
+</section>
+
+<footer style="background:#0d2e13; text-align:center; padding:30px 20px; margin-top:50px;">
+    <p>© 2026 Strong Together Youth Team Club | Kambuga Town Council</p>
+</footer>
+</body>
+</html>

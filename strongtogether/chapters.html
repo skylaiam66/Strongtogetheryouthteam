@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapters - Strong Together Youth Team</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .chapters-grid { 
+            display:grid; 
+            grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); 
+            gap:30px; 
+            margin-top:40px; 
+        }
+        .chapter-card { 
+            background:#1a3a1f; 
+            border-radius:10px; 
+            border:2px solid #22c55e; 
+            overflow:hidden; 
+            transition:0.3s; 
+            text-align:left;
+        }
+        .chapter-card:hover { transform:translateY(-8px); box-shadow:0 10px 25px rgba(34,197,94,0.25); }
+        .chapter-card img { width:100%; height:220px; object-fit:cover; }
+        .chapter-content { padding:25px; }
+        .districts { font-size:0.9rem; color:#aaa; margin:10px 0; }
+    </style>
+</head>
+<body>
+    <header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+        <h1>OUR CHAPTERS</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="chapters.html">Chapters</a>
+        <a href="services.html">Services</a>
+        <a href="membership.html">Membership</a>
+        <a href="donate.html">Donate</a>
+        <a href="booking.html">Book</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section style="max-width:1200px; margin:auto; padding:60px 20px; text-align:center;">
+        <h2>STRONG TOGETHER YOUTH TEAM CHAPTERS</h2>
+        <div class="green-line"></div>
+        <p style="max-width:800px; margin:20px auto; font-size:1.1rem;">
+            We are active in different regions of Uganda. Find and join your nearest chapter today.
+        </p>
+
+        <div class="chapters-grid">
+            <!-- ANKOLE CHAPTER -->
+            <div class="chapter-card">
+                <img src="images/slide6.jpg" alt="Ankole Region Chapter">
+                <div class="chapter-content">
+                    <h3 style="color:#22c55e; margin-bottom:10px;">Ankole Region Chapter</h3>
+                    <p class="districts"><b>Districts:</b> Mbarara, Ntungamo, Bushenyi, Isingiro, Kiruhura, Ibanda, Sheema, Rubirizi, Mitooma, Buhweju, Kazo, Rwampara, Mbarara City</p>
+                    <p>Empowering youth through leadership training, sports, agriculture, entrepreneurship and community projects across Ankole.</p>
+                    <a href="ankole-chapter.html" class="btn" style="background:#22c55e; color:#000; width:100%; margin-top:15px;">View Chapter</a>
+                </div>
+            </div>
+
+            <!-- KIGEZI CHAPTER -->
+            <div class="chapter-card">
+                <img src="images/slide7.jpg" alt="Kigezi Region Chapter">
+                <div class="chapter-content">
+                    <h3 style="color:#22c55e; margin-bottom:10px;">Kigezi Region Chapter</h3>
+                    <p class="districts"><b>Districts:</b> Kabale, Kisoro, Rukungiri, Kanungu, Rubanda, Rukiga</p>
+                    <p>Focus on climate action, tourism, education support and youth skilling in the Kigezi sub-region.</p>
+                    <a href="kigezi-chapter.html" class="btn" style="background:#22c55e; color:#000; width:100%; margin-top:15px;">View Chapter</a>
+                </div>
+            </div>
+
+            <!-- COMING SOON -->
+            <div class="chapter-card" style="opacity:0.8;">
+                <img src="images/slide10.jpg" alt="New Chapter">
+                <div class="chapter-content">
+                    <h3 style="color:#22c55e; margin-bottom:10px;">Start a Chapter</h3>
+                    <p class="districts"><b>Your District Here</b></p>
+                    <p>Want to lead in your region? We support you to start and run a Strong Together Chapter.</p>
+                    <a href="contact.html" class="btn" style="background:#25D366; width:100%; margin-top:15px;">Contact Us</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="membership.html" class="btn" style="background:#25D366; padding:15px 40px; margin-top:50px;">Join Any Chapter Today</a>
+    </section>
+
+    <footer style="background:#0d2e13; text-align:center; padding:30px 20px; margin-top:50px; border-top:2px solid #22c55e;">
+        <p>© 2026 Strong Together Youth Team Club | Kambuga Town Council</p>
+    </footer>
+</body>
+</html>
