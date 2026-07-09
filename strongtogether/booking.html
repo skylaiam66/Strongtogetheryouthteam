@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Us</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .booking-options { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:30px; margin-top:40px; }
+        .booking-card { 
+            background:#1a3a1f; 
+            border-radius:10px; 
+            border:2px solid #22c55e; 
+            padding:40px 30px; 
+            transition:0.3s; 
+            text-align:center;
+        }
+        .booking-card:hover { transform:translateY(-8px); background:#2d4a30; }
+        .booking-icon { font-size:3rem; margin-bottom:15px; }
+    </style>
+</head>
+<body>
+<header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+    <h1>BOOK STRONG TOGETHER YOUTH TEAM</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="chapters.html">Chapters</a>
+    <a href="services.html">Services</a>
+    <a href="membership.html">Membership</a>
+    <a href="donate.html">Donate</a>
+    <a href="booking.html">Book</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section style="max-width:1000px; margin:auto; padding:60px 20px; text-align:center;">
+    <h2>BOOK US FOR EVENTS & SERVICES</h2>
+    <div class="green-line"></div>
+    <p style="font-size:1.1rem; margin-bottom:20px;">
+         <b>Youth trainings, Tours, Performances</b> <br>
+        Choose your preferred way to book us below.
+    </p>
+
+    <div class="booking-options">
+        <!-- OPTION 1: WHATSAPP -->
+        <div class="booking-card">
+            <div class="booking-icon">📱</div>
+            <h3 style="color:#22c55e; margin-bottom:15px;">Book via WhatsApp</h3>
+            <p style="margin-bottom:20px;">Fast response. Send us your event details directly.</p>
+            <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20book%20your%20services.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0AEvent%20Type%3A%20%0AEvent%20Date%3A%20%0ALocation%2FDistrict%3A%20%0ADetails%3A%20" 
+            target="_blank" 
+            class="btn" 
+            style="background:#25D366; font-size:1.1rem; padding:15px 30px;">
+                Book on WhatsApp
+            </a>
+        </div>
+
+        <!-- OPTION 2: EMAIL -->
+        <div class="booking-card">
+            <div class="booking-icon">📧</div>
+            <h3 style="color:#22c55e; margin-bottom:15px;">Book via Email</h3>
+            <p style="margin-bottom:20px;">Send us a detailed email and we’ll get back to you.</p>
+            <a href="mailto:strongtogetheryouthteam@gmail.com?subject=Booking%20Request%20-%20Strong%20Together%20Youth%20Team&body=Hello%20Strong%20Together%20Youth%20Team%2C%0A%0AI%20would%20like%20to%20book%20your%20services.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0AEvent%20Type%3A%20%0AEvent%20Date%3A%20%0ALocation%2FDistrict%3A%20%0ADetails%3A%20%0A%0AThank%20you" 
+            class="btn" 
+            style="background:#22c55e; color:#000; font-size:1.1rem; padding:15px 30px;">
+                Book via Email
+            </a>
+            <p style="margin-top:15px; font-size:0.9rem;">strongtogetheryouthteam@gmail.com</p>
+        </div>
+    </div>
+
+    <p style="margin-top:40px; font-size:0.9rem;">
+        We will respond within 24 hours. For urgent bookings, use WhatsApp.
+    </p>
+</section>
+
+<footer style="background:#0d2e13; text-align:center; padding:30px 20px; margin-top:50px;">
+    <p>© 2026 Strong Together Youth Team Club | Kambuga Town Council</p>
+</footer>
+</body>
+</html>
