@@ -3,11 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Book Us</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Book Us - Strong Together Youth Team</title>
     <style>
-        .booking-options { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:30px; margin-top:40px; }
-        .booking-card { 
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background:#0d2e13; color:#e8f5e9; line-height:1.7; }
+
+        /* HEADER */
+  header { background:#0d2e13; padding:60px 20px; text-align:center; border-bottom: 2px solid rgba(34, 197, 94, 0.3); }
+  header h1 { font-size: 2.5rem; color: #ff9a03; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); }
+
+        /* NAV - SAME AS ALL PAGES */
+  nav {
+    background: rgba(13, 46, 19, 0.9);
+    backdrop-filter: blur(8px);
+    padding: 18px 15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+    border-bottom: 2px solid rgba(34, 197, 94, 0.3);
+  }
+  nav a {
+    color: #000;
+    background: linear-gradient(145deg, #ff9a03, #ff7a00);
+    text-decoration: none;
+    margin: 6px 8px;
+    font-weight: 700;
+    padding: 12px 22px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 10px rgba(255, 154, 3, 0.3);
+    letter-spacing: 0.5px;
+  }
+  nav a:hover {
+    background: #000;
+    color: #ff9a03;
+    border: 2px solid #ff9a03;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(255, 154, 3, 0.5);
+  }
+  nav a.active { /* Highlights Book page */
+    background: #ff9a03;
+    color: #000;
+    box-shadow: 0 0 20px rgba(255, 154, 3, 0.8);
+    border: 2px solid #ff9a03;
+  }
+
+        /* SECTIONS */
+        section { max-width:1000px; margin:auto; padding:60px 20px; text-align:center; }
+        h2 { color:#22c55e; margin-bottom:20px; font-size:2rem; }
+  .green-line { width:80px; height:4px; background:#22c55e; margin:0 auto 30px; }
+
+        /* BOOKING CARDS */
+  .booking-options { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:30px; margin-top:40px; }
+  .booking-card { 
             background:#1a3a1f; 
             border-radius:10px; 
             border:2px solid #22c55e; 
@@ -15,12 +66,55 @@
             transition:0.3s; 
             text-align:center;
         }
-        .booking-card:hover { transform:translateY(-8px); background:#2d4a30; }
-        .booking-icon { font-size:3rem; margin-bottom:15px; }
+  .booking-card:hover { transform:translateY(-8px); background:#2d4a30; box-shadow:0 10px 25px rgba(34,197,94,0.2); }
+  .booking-icon { font-size:3rem; margin-bottom:15px; }
+
+        /* BUTTONS */
+  .btn {
+    display:inline-block;
+    padding:15px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    margin-top:10px;
+    transition: all 0.3s ease;
+    font-size:1.1rem;
+    border: 2px solid transparent;
+  }
+  .btn-whatsapp {
+    background: linear-gradient(145deg, #25D366, #1ebe5a);
+    color:#000;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+  }
+  .btn-whatsapp:hover {
+    background:#000;
+    color:#25D366;
+    border: 2px solid #25D366;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
+  }
+  .btn-email {
+    background: linear-gradient(145deg, #22c55e, #16a34a);
+    color:#000;
+    box-shadow: 0 5px 15px rgba(34, 197, 94, 0.4);
+  }
+  .btn-email:hover {
+    background:#000;
+    color:#22c55e;
+    border: 2px solid #22c55e;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(34, 197, 94, 0.6);
+  }
+
+  footer { background:#08701b; text-align:center; padding:30px 20px; margin-top:50px; border-top:2px solid #22c55e; }
+
+        @media (max-width: 768px) {
+      nav a { padding:10px 16px; margin:4px 5px; font-size:0.9rem; }
+        }
     </style>
 </head>
 <body>
-<header style="background:#0d2e13; padding:60px 20px; text-align:center;">
+<header>
     <h1>BOOK STRONG TOGETHER YOUTH TEAM</h1>
 </header>
 
@@ -31,11 +125,11 @@
     <a href="services.html">Services</a>
     <a href="membership.html">Membership</a>
     <a href="donate.html">Donate</a>
-    <a href="booking.html">Book</a>
+    <a href="booking.html" class="active">Book</a> <!-- ACTIVE -->
     <a href="contact.html">Contact</a>
 </nav>
 
-<section style="max-width:1000px; margin:auto; padding:60px 20px; text-align:center;">
+<section>
     <h2>BOOK US FOR EVENTS & SERVICES</h2>
     <div class="green-line"></div>
     <p style="font-size:1.1rem; margin-bottom:20px;">
@@ -51,8 +145,7 @@
             <p style="margin-bottom:20px;">Fast response. Send us your event details directly.</p>
             <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%2C%20I%20would%20like%20to%20book%20your%20services.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0AEvent%20Type%3A%20%0AEvent%20Date%3A%20%0ALocation%2FDistrict%3A%20%0ADetails%3A%20" 
             target="_blank" 
-            class="btn" 
-            style="background:#25D366; font-size:1.1rem; padding:15px 30px;">
+            class="btn btn-whatsapp">
                 Book on WhatsApp
             </a>
         </div>
@@ -63,8 +156,7 @@
             <h3 style="color:#22c55e; margin-bottom:15px;">Book via Email</h3>
             <p style="margin-bottom:20px;">Send us a detailed email and we’ll get back to you.</p>
             <a href="mailto:strongtogetheryouthteam@gmail.com?subject=Booking%20Request%20-%20Strong%20Together%20Youth%20Team&body=Hello%20Strong%20Together%20Youth%20Team%2C%0A%0AI%20would%20like%20to%20book%20your%20services.%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0AEvent%20Type%3A%20%0AEvent%20Date%3A%20%0ALocation%2FDistrict%3A%20%0ADetails%3A%20%0A%0AThank%20you" 
-            class="btn" 
-            style="background:#22c55e; color:#000; font-size:1.1rem; padding:15px 30px;">
+            class="btn btn-email">
                 Book via Email
             </a>
             <p style="margin-top:15px; font-size:0.9rem;">strongtogetheryouthteam@gmail.com</p>
@@ -72,12 +164,12 @@
     </div>
 
     <p style="margin-top:40px; font-size:0.9rem;">
-        We will respond within 24 hours. For urgent bookings, use WhatsApp.
+
     </p>
 </section>
 
-<footer style="background:#0d2e13; text-align:center; padding:30px 20px; margin-top:50px;">
-    <p>© 2026 Strong Together Youth Team Club | Kambuga Town Council</p>
+<footer>
+    <p>© 2026 Strong Together Youth Team Club</p>
 </footer>
 </body>
 </html>

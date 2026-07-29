@@ -4,39 +4,116 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kigezi Chapter - Strong Together Youth Team</title>
-  <link rel="stylesheet" href="style.css">
-
   <style>
-    /* PAGE SPECIFIC - District tags, event cards, gallery */
-    .district-tags { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
-    .tag { background:#1a3a1f; border:1px solid #ff9a03; padding:8px 15px; border-radius:20px; font-size:0.9rem; }
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background:#0d2e13; color:#e8f5e9; line-height:1.7; }
+
+        /* HEADER */
+  header { background:#0d2e13; padding:60px 20px; text-align:center; border-bottom: 2px solid rgba(34, 197, 94, 0.3); }
+  header h1 { font-size: 2.5rem; color: #ff9a03; text-shadow: 2px 2px 8px rgba(0,0,0,0.7); }
+
+        /* NAV */
+  nav {
+    background: rgba(13, 46, 19, 0.9);
+    backdrop-filter: blur(8px);
+    padding: 18px 15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+    border-bottom: 2px solid rgba(34, 197, 94, 0.3);
+  }
+  nav a {
+    color: #000;
+    background: linear-gradient(145deg, #ff9a03, #ff7a00);
+    text-decoration: none;
+    margin: 6px 8px;
+    font-weight: 700;
+    padding: 12px 22px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 10px rgba(255, 154, 3, 0.3);
+  }
+  nav a:hover {
+    background: #000;
+    color: #ff9a03;
+    border: 2px solid #ff9a03;
+    transform: translateY(-3px);
+  }
+  nav a.active {
+    background: #ff9a03;
+    color: #000;
+    box-shadow: 0 0 20px rgba(255, 154, 3, 0.8);
+    border: 2px solid #ff9a03;
+  }
+
+        /* SECTIONS */
+        section { max-width:1200px; margin:auto; padding:60px 20px; text-align:center; }
+        h2 { color:#22c55e; margin-bottom:20px; font-size:2rem; }
+  .green-line { width:80px; height:4px; background:#22c55e; margin:0 auto 30px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:25px; }
+
+        /* BUTTONS */
+  .btn {
+    display:inline-block;
+    background: linear-gradient(145deg, #ff9a03, #ff7a00);
+    color:#000;
+    padding:14px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 154, 3, 0.4);
+    border: 2px solid transparent;
+  }
+  .btn:hover {
+    background:#000;
+    color:#ff9a03;
+    border: 2px solid #ff9a03;
+    transform: translateY(-3px);
+  }
+  .btn-whatsapp {
+    background: linear-gradient(145deg, #25D366, #1ebe5a);
+  }
+  .btn-whatsapp:hover {
+    color:#25D366;
+    border: 2px solid #25D366;
+  }
+
+        /* PAGE SPECIFIC */
+  .district-tags { margin-top:20px; display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+  .tag { background:#1a3a1f; border:1px solid #ff9a03; padding:8px 15px; border-radius:20px; font-size:0.9rem; transition:0.3s; }
+  .tag:hover { background:#ff9a03; color:#000; }
     
-    .event-card { background:#1a3a1f; border-radius:10px; border-left:4px solid #ff9a03; overflow:hidden; text-align:left; transition:0.3s; }
-    .event-card:hover { transform:translateY(-5px); background:#2d4a30; }
-    .event-card img { width:100%; height:200px; object-fit:cover; }
-    .event-card-content { padding:20px; }
-    .event-card h3 { color:#ff9a03; margin-bottom:10px; }
+  .card { background:#1a3a1f; border-radius:10px; border-left:4px solid #ff9a03; text-align:left; transition:0.3s; padding:25px; }
+  .card:hover { transform:translateY(-5px); background:#2d4a30; }
+  .card h3 { color:#ff9a03; margin-bottom:10px; }
     
-    .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:15px; margin-top:30px; }
-    .gallery img { width:100%; height:200px; object-fit:cover; border-radius:10px; border:2px solid #ff9a03; transition:0.3s; }
-    .gallery img:hover { transform:scale(1.05); }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:15px; margin-top:30px; }
+  .gallery img { width:100%; height:200px; object-fit:cover; border-radius:10px; border:2px solid #ff9a03; transition:0.3s; }
+  .gallery img:hover { transform:scale(1.05); border-color:#22c55e; }
     
-    .testimonial-card { background:#1a3a1f; padding:25px; border-radius:10px; border-left:4px solid #ff9a03; text-align:center; }
-    .testimonial-img { width:80px; height:80px; border-radius:50%; object-fit:cover; border:3px solid #ff9a03; margin-bottom:15px; }
-  </style>
+  .testimonial-card { background:#1a3a1f; padding:25px; border-radius:10px; border-left:4px solid #ff9a03; text-align:center; }
+  .testimonial-img { width:80px; height:80px; border-radius:50%; object-fit:cover; border:3px solid #ff9a03; margin-bottom:15px; }
+
+  footer { background:#057019; text-align:center; padding:30px 20px; margin-top:50px; border-top:2px solid #22c55e; }
+    </style>
 </head>
 <body>
 
   <!-- HEADER -->
-  <header style="background:#0d2e13; padding:60px 20px; text-align:center;">
-    <h1 style="color:#ff9a03; font-size:2.5rem;">KIGEZI CHAPTER</h1>
+  <header>
+    <h1>KIGEZI CHAPTER</h1>
   </header>
 
-  <!-- NAV - WITH CHAPTERS ACTIVE -->
+  <!-- NAV -->
   <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About</a>
-    <a href="chapters.html" class="active">Chapters</a> <!-- ACTIVE -->
+    <a href="chapters.html" class="active">Chapters</a>
     <a href="services.html">Services</a>
     <a href="membership.html">Membership</a>
     <a href="donate.html">Donate</a>
@@ -55,10 +132,10 @@
   </section>
 
   <!-- ABOUT -->
-  <section style="text-align:center;">
+  <section>
     <h2>ABOUT KIGEZI CHAPTER</h2>
     <div class="green-line"></div>
-    <p style="font-size: 1.1rem; line-height: 1.8;">
+    <p style="font-size: 1.1rem; line-height: 1.8; max-width:900px; margin:auto;">
       Serving youth across the <b>Kigezi Sub-region</b>. We focus on tourism, education, health, climate action and leadership development in the hills of Kigezi.
     </p>
     <div class="district-tags">
@@ -91,54 +168,6 @@
     </div>
   </section>
 
-  <!-- UPCOMING EVENTS WITH IMAGES -->
-  <section>
-    <h2>UPCOMING EVENTS</h2>
-    <div class="green-line"></div>
-    
-    <div class="grid">
-      <!-- EVENT 1: CAREER WORKSHOP -->
-      <div class="event-card">
-          <img src="images/slide5.jpg" alt="Career Guidance Workshop">
-          <div class="event-card-content">
-              <h3>Career Guidance Workshop</h3>
-              <p><b>📅 Date:</b> 20th May 2026</p>
-              <p><b>📍 Venue:</b> Kabale Youth Center</p>
-              <p><b>💰 Fee:</b> Free for Members</p>
-              <p style="font-size:0.9rem; color:#ccc;">CV Writing, Interview Skills, Career Paths for S4/S6 Leavers</p>
-              <a href="contact.html" class="btn" style="width:100%;">Register</a>
-          </div>
-      </div>
-
-      <!-- EVENT 2: MOUNTAIN HIKE -->
-      <div class="event-card">
-          <img src="images/slide4.jpg" alt="Mountain Hike">
-          <div class="event-card-content">
-              <h3>Mountain Hike & Clean-up</h3>
-              <p><b>📅 Date:</b> July 2026</p>
-              <p><b>📍 Venue:</b> Mgahinga National Park</p>
-              <p><b>💰 Fee:</b> UGX 40,000/=</p>
-              <p style="font-size:0.9rem; color:#ccc;">Hiking, Team Bonding + Community Clean-up Exercise</p>
-              <a href="https://wa.me/256748093458?text=Hello%20Kigezi%20Chapter%2C%20I%20want%20to%20join%20Mgahinga%20Hike%20July%202026" 
-                 class="btn" style="background:#25D366; width:100%;">Book Now</a>
-          </div>
-      </div>
-
-      <!-- EVENT 3: YOUTH SUMMIT -->
-      <div class="event-card">
-          <img src="images/slide10.jpg" alt="Kigezi Youth Summit">
-          <div class="event-card-content">
-              <h3>Kigezi Youth Summit</h3>
-              <p><b>📅 Date:</b> September 2026</p>
-              <p><b>📍 Venue:</b> Rukungiri District</p>
-              <p><b>💰 Fee:</b> UGX 25,000/=</p>
-              <p style="font-size:0.9rem; color:#ccc;">Leadership, Climate Action & Entrepreneurship Discussions</p>
-              <a href="contact.html" class="btn" style="width:100%;">Register</a>
-          </div>
-      </div>
-    </div>
-  </section>
-
   <!-- GALLERY -->
   <section style="background:#0d2e13;">
       <h2>GALLERY</h2>
@@ -146,11 +175,11 @@
       <div class="gallery">
           <img src="images/slide4.jpg" alt="Mountain Hike">
           <img src="images/slide5.jpg" alt="Career Workshop">
-          <img src="images/slide10.jpg" alt="Community Work">
+          <img src="images/slide27.jpg" alt="Community Work">
       </div>
   </section>
 
-  <!-- TESTIMONIALS WITH IMAGES -->
+  <!-- TESTIMONIALS - EXACT SAME AS ANKOLE -->
   <section>
     <h2>TESTIMONIALS</h2>
     <div class="green-line"></div>
@@ -158,26 +187,26 @@
     <div class="grid">
         <!-- TESTIMONIAL 1 -->
         <div class="testimonial-card">
-            <img src="images/testimonial4.jpg" alt="Grace from Kabale" class="testimonial-img">
-            <p>"This team gave me confidence to lead. Through their mentorship I started my own agri-business."</p>
-            <h4 style="color:#ff9a03; margin-top:10px;">Grace</h4>
-            <p style="font-size:0.9rem; color:#aaa;">Kabale District</p>
+            <img src="images/slide25.jpg" alt="Howard from Ntungamo" class="testimonial-img">
+            <p>"Ankole Chapter gave me skills in entrepreneurship. I started my own business and I am now independent."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Howard</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Ntungamo District</p>
         </div>
 
         <!-- TESTIMONIAL 2 -->
         <div class="testimonial-card">
-            <img src="images/testimonial5.jpg" alt="David from Kisoro" class="testimonial-img">
-            <p>"The tourism adventures connected me with youth from all 6 districts. We are one Kigezi."</p>
-            <h4 style="color:#ff9a03; margin-top:10px;">David</h4>
-            <p style="font-size:0.9rem; color:#aaa;">Kisoro District</p>
+            <img src="images/slide26.jpg" alt="Ronnie from Kanungu" class="testimonial-img">
+            <p>"The leadership training helped me become a youth mobilizer in my community. We are growing together."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Ronnie</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Kanungu District</p>
         </div>
 
         <!-- TESTIMONIAL 3 -->
         <div class="testimonial-card">
-            <img src="images/testimonial6.jpg" alt="Sarah from Rukungiri" class="testimonial-img">
-            <p>"The climate training helped me start a tree nursery. Now I sell 500 seedlings monthly."</p>
-            <h4 style="color:#ff9a03; margin-top:10px;">Sarah</h4>
-            <p style="font-size:0.9rem; color:#aaa;">Rukungiri District</p>
+            <img src="images/slide27.jpg" alt="Derick Director" class="testimonial-img">
+            <p>"As a director, I’ve seen Strong Together transform lives. This is the future of youth empowerment."</p>
+            <h4 style="color:#ff9a03; margin-top:10px;">Derick</h4>
+            <p style="font-size:0.9rem; color:#aaa;">Director</p>
         </div>
     </div>
   </section>
@@ -190,18 +219,17 @@
     
     <a href="https://wa.me/256748093458?text=Hello%20Strong%20Together%20Youth%20Team%20Kigezi%20Chapter%2C%20I%20want%20to%20join.%0A%0AFull%20Name%3A%20%0ADistrict%3A%20%0APhone%3A%20" 
     target="_blank" 
-    class="btn" 
-    style="background:#25D366; margin:10px;">
+    class="btn btn-whatsapp">
         Join via WhatsApp
     </a>
-    <a href="contact.html" class="btn" style="margin:10px;">
+    <a href="contact.html" class="btn">
         Contact Chapter Leaders
     </a>
   </section>
 
   <!-- FOOTER -->
   <footer>
-    <p>© 2026 Strong Together Youth Team - Kigezi Chapter | Kambuga Town Council</p>
+    <p>© 2026 Strong Together Youth Team </p>
   </footer>
 
 </body>
